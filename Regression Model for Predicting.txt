@@ -1,0 +1,12 @@
+Regression Model for Predicting NIFTY 50 Stock Price Changes
+This project implements a linear regression model to predict the next day percentage change in closing price for multiple stocks in the NIFTY 50 index, using historical stock data.
+
+Key Features:
+Loads and cleans daily stock price data with features like Open, High, Low, VWAP, Volume, and Turnover.
+Creates lagged features (previous day's values) to use as predictors.
+Targets the percentage change in the closing price for the next day.
+Splits data chronologically for training and testing to simulate real-world forecasting.
+Trains a LinearRegression model from scikit-learn on these features.
+Evaluates performance using RMSE, R² score, and directional accuracy (whether the model correctly predicts rise or fall).
+Outputs predicted percentage change and estimated closing price for the next day for each stock symbol in the dataset.
+Provides a human-readable summary of predictions for quick interpretation.
